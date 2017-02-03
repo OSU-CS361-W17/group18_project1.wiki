@@ -1,1 +1,3 @@
 As a user, I want to use the main function to call all others function to play this battleship game. conversation: Players need to create their own ships, and input coordinates data to fire to target. Confirmation: Then the system will judge whether players hit their opponent. As a user, i want until one of the two play's all ship destroyed,to complete the game.
+
+As a user, I want to create each ship and their different property in this game and fire to ship of enemy. Conversation: Set the ship in the game, find and attack enemy ship. Confirmation: Fire to the ship until each user have no ship on the battlefield
